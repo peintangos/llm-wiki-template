@@ -1,0 +1,11 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Obsidian local UI state
+.obsidian/workspace.json
+
+# Logs and temp files
+*.log
+tmp/
+
